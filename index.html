@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BORApharma | Pharmacy Management System & Pharmacy POS</title>
+<meta name="description" content="BORApharma is a pharmacy management system that helps you manage your pharmacy smarter, safer, and faster with batch-based stock management, expiry alerts, medicine records, prescription support, and fast pharmacy POS.">
+<meta name="keywords" content="BORApharma, pharmacy management system, pharmacy POS, pharmacy software, batch stock management, expiry alerts, medicine master list, prescription support, patient management, stock management, BORAsuite, BORApos, LWEGATECH">
+<meta name="author" content="LWEGATECH"/>
+<meta property="og:title" content="BORApharma | Pharmacy Management System & Pharmacy POS"/>
+<meta property="og:description" content="BORApharma is a pharmacy management system that helps you manage your pharmacy smarter, safer, and faster with batch-based stock management, expiry alerts, medicine records, prescription support, and fast pharmacy POS."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://borapharma.cloud" />
+<meta property="og:image" content="https://borapharma.cloud/assets/images/banner-BORApharma.jpg" />
+<meta name="description" content="BORApharma is a dedicated pharmacy management system built for batch tracking, expiry alerts, dispensing, and full stock control.">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="cursor" id="cur"></div>
+<div class="cursor-ring" id="curR"></div>
+
+<!-- ══ NAV ══════════════════════════════════════════ -->
+<nav id="mainNav">
+  <a href="#home" class="nav-logo"><img src="assets/images/borapharma-logo.png" alt="BORApharma"></a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#features" class="active">Features</a></li>
+      <li><a href="#why">Why BORApharma</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faqs">FAQs</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="https://app.borapharma.cloud/login" class="btn btn-red">Open App &nbsp;<i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+  <div class="ham" id="hamBtn" onclick="toggleMob()"><span></span><span></span><span></span></div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="#features">Features</a>
+  <a href="#why">Why BORApharma</a>
+  <a href="#whois">Who It's For</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#faqs">FAQs</a>
+  <a href="https://app.borapharma.cloud/login" class="btn btn-red btn-block">Open App</a>
+</div>
+
+<section id="home" class="hero">
+  <div class="hero-bg-decor">
+    <div class="hex-grid"></div>
+    <div class="hero-circles">
+      <div class="hc-1"></div>
+      <div class="hc-2"></div>
+      <div class="hc-3"></div>
+      <div class="hc-4"></div>
+    </div>
+    <div class="dots-pattern"></div>
+  </div>
+
+  <div class="hero-text">
+    <h1 class="fade-up d2">
+      Revolutionize Your<br>
+      <span>Pharmacy</span>
+    </h1>
+    <h2 class="fade-up d3">Manage seamlessly. Deliver faster.</h2>
+    <p class="hero-desc fade-up d3">BORApharma is your all-in-one pharmacy management system built for batch tracking, expiry alerts, dispensing, and full stock control.</p>
+    
+    <div class="hero-feature-cards fade-up d4">
+      <div class="hf-card">
+        <i class="fa-solid fa-calendar-xmark hf-icon"></i>
+        <div class="hf-label">Drug Expiry Date</div>
+      </div>
+      <div class="hf-card red">
+        <i class="fa-solid fa-barcode hf-icon"></i>
+        <div class="hf-label">Batch Tracking</div>
+      </div>
+      <div class="hf-card">
+        <i class="fa-solid fa-capsules hf-icon"></i>
+        <div class="hf-label">Dispensing</div>
+      </div>
+      <div class="hf-card">
+        <i class="fa-solid fa-list hf-icon"></i>
+        <div class="hf-label">Master Medicine List</div>
+      </div>
+      <div class="hf-card red">
+        <i class="fa-solid fa-users hf-icon"></i>
+        <div class="hf-label">Patients Management</div>
+      </div>
+      <div class="hf-card">
+        <i class="fa-solid fa-boxes-stacked hf-icon"></i>
+        <div class="hf-label">Stock Management</div>
+      </div>
+    </div>
+
+    <div class="trusted-by fade-up d4">
+      <span class="trusted-label">Trusted By</span>
+      <div class="trusted-icons">
+        <div class="trusted-icon"><i class="fa-solid fa-hospital"></i></div>
+        <div class="trusted-icon"><i class="fa-solid fa-user-doctor"></i></div>
+        <div class="trusted-icon"><i class="fa-solid fa-mortar-pestle"></i></div>
+        <div class="trusted-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+        <div class="trusted-icon"><i class="fa-solid fa-stethoscope"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual fade-up d3">
+    <div class="hero-image-container">
+      <div class="hero-ring hero-ring-1"></div>
+      <div class="hero-ring hero-ring-2"></div>
+      <div class="hero-ring hero-ring-3"></div>
+      <div class="hero-ring-solid"></div>
+      
+      <img src="assets/images/banner-BORApharma-removebg-preview.png" alt="Pharmacist" class="hero-image">
+      
+      <div class="float-feature ff-1">
+        <i class="fa-solid fa-calendar-xmark"></i>
+        <span>Drug Expiry</span>
+      </div>
+      <div class="float-feature ff-2">
+        <i class="fa-solid fa-barcode"></i>
+        <span>Batch Tracking</span>
+      </div>
+      <div class="float-feature ff-3">
+        <i class="fa-solid fa-capsules"></i>
+        <span>Dispensing</span>
+      </div>
+      <div class="float-feature ff-4">
+        <i class="fa-solid fa-list"></i>
+        <span>Medicine List</span>
+      </div>
+      <div class="float-feature ff-5">
+        <i class="fa-solid fa-users"></i>
+        <span>Patients</span>
+      </div>
+      <div class="float-feature ff-6">
+        <i class="fa-solid fa-boxes-stacked"></i>
+        <span>Stock</span>
+      </div>
+      
+
+    </div>
+  </div>
+
+  <div class="hero-scroll"><div class="hero-scroll-line"></div>Scroll to explore</div>
+</section>
+
+<!-- ══ PROBLEM ═══════════════════════════════════════ -->
+<section class="problem">
+  <div class="container">
+    <div class="sec-eye sec-eye-center">The Challenge</div>
+    <h2 class="sec-h2">Pharmacies Need More<br><span class="acc">Than a Normal POS.</span></h2>
+    <p class="sec-sub">A pharmacy is not an ordinary retail shop. Medicines expire, batches matter, prescriptions may need attention, and stock mistakes can cost lives and money. BORApharma is designed around these realities.</p>
+    <div class="problem-grid">
+      <div class="prob-card">
+        <div class="prob-ico"><i class="fa-solid fa-clock"></i></div>
+        <h3>Expiry Pressure</h3>
+        <p>Know which medicines are nearing expiry before they become losses — with automated alerts and batch-level visibility.</p>
+      </div>
+      <div class="prob-card">
+        <div class="prob-ico"><i class="fa-solid fa-layer-group"></i></div>
+        <h3>Batch Complexity</h3>
+        <p>Capture batch details precisely and prepare for stronger stock accountability at every dispensing point.</p>
+      </div>
+      <div class="prob-card">
+        <div class="prob-ico"><i class="fa-solid fa-capsules"></i></div>
+        <h3>Medicine Accuracy</h3>
+        <p>Use a structured medicine master list to reduce manual typing, dispensing errors, and stock confusion.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURES ══════════════════════════════════════ -->
+<section id="features" class="features">
+  <div class="container">
+    <div class="sec-eye">Core Features</div>
+    <h2 class="sec-h2 sec-h2-white">Everything Your Pharmacy<br><span class="acc">Needs to Operate Better.</span></h2>
+    <p class="sec-sub">From first drug setup to dispensing and stock monitoring — BORApharma keeps your pharmacy organised, compliant, and fast.</p>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="feat-n">01</div>
+        <div class="feat-ico"><i class="fa-solid fa-calendar-xmark"></i></div>
+        <h3>Drug Expiry Date</h3>
+        <p>Track medicine expiry dates by batch and get automated alerts before stock becomes a loss.</p>
+        <div class="feat-badge">Core</div>
+      </div>
+      <div class="feat">
+        <div class="feat-n">02</div>
+        <div class="feat-ico"><i class="fa-solid fa-barcode"></i></div>
+        <h3>Batch Tracking</h3>
+        <p>Track every medicine by batch number and expiry date — no more guesswork, no more losses.</p>
+        <div class="feat-badge">Pharmacy</div>
+      </div>
+      <div class="feat">
+        <div class="feat-n">03</div>
+        <div class="feat-ico"><i class="fa-solid fa-capsules"></i></div>
+        <h3>Dispensing</h3>
+        <p>Sell by tablets, strips, or bottles — stock deducts automatically with every transaction.</p>
+        <div class="feat-badge">POS</div>
+      </div>
+      <div class="feat">
+        <div class="feat-n">04</div>
+        <div class="feat-ico"><i class="fa-solid fa-list"></i></div>
+        <h3>Master Medicine List</h3>
+        <p>Search and prefill medicine details for faster, cleaner drug setup with reduced typing errors.</p>
+        <div class="feat-badge">Core</div>
+      </div>
+      <div class="feat">
+        <div class="feat-n">05</div>
+        <div class="feat-ico"><i class="fa-solid fa-users"></i></div>
+        <h3>Patients Management</h3>
+        <p>Manage patient records, prescription history, and dispensing logs in one organized system.</p>
+        <div class="feat-badge">Care</div>
+      </div>
+      <div class="feat">
+        <div class="feat-n">06</div>
+        <div class="feat-ico"><i class="fa-solid fa-boxes-stacked"></i></div>
+        <h3>Stock Management</h3>
+        <p>Manage medicines, variants, units, pricing, and availability in one clean, structured place.</p>
+        <div class="feat-badge">Core</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SHOWCASE (images) ════════════════════════════ -->
+<section class="showcase">
+  <div class="container">
+    <div class="showcase-grid">
+      <div class="showcase-imgs">
+        <div class="sh-img-large">
+          <img src="assets/images/borapharma-display1.jpg" alt="BORApharma Dashboard">
+        </div>
+        <div class="sh-bottom-row">
+          <div class="sh-img-small">
+            <img src="assets/images/borapharma-display2.jfif" alt="Pharmacy Stock">
+          </div>
+          <div class="sh-img-small">
+            <img src="assets/images/borapharma-display3.jfif" alt="Batch Tracking">
+          </div>
+        </div>
+      </div>
+      <div class="showcase-text">
+        <div class="sec-eye">Built Different</div>
+        <h2 class="sec-h2 sec-h2-dark">Built on BORAsuite.<br><span class="acc">Specialized for Pharmacies.</span></h2>
+        <p class="sec-sub">BORAsuite is the core engine. BORApharma is the pharmacy-focused experience that gives medicine businesses a familiar, focused, and powerful workflow.</p>
+        <div class="why-list">
+          <div class="why-item">
+            <div class="why-dot"><i class="fa-solid fa-pills"></i></div>
+            <div><h4>Built for pharmacies, not adapted</h4><p>Every workflow is designed around how medicines are stocked and dispensed — not retrofitted from retail.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-dot"><i class="fa-solid fa-shield-check"></i></div>
+            <div><h4>Reduces losses from expired stock</h4><p>Proactive expiry tracking protects your revenue and ensures patient safety at every counter.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-dot"><i class="fa-solid fa-mobile-screen"></i></div>
+            <div><h4>Works on phone, tablet & desktop</h4><p>Cloud-based and fully responsive — your pharmacy runs wherever you are.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY ═══════════════════════════════════════════ -->
+<section id="why" class="why">
+  <div class="container">
+    <div class="why-split">
+      <div class="why-left">
+        <div class="sec-eye">Why BORApharma</div>
+        <h2 class="sec-h2">Unlike Generic POS.<br><span class="acc">Pharmacy First.</span></h2>
+        <p class="sec-sub">BORApharma understands pharmacy operations from the ground up — not as a feature bolted on top of retail software.</p>
+        <div class="margin-top-36 flex-gap-sm">
+          <a href="https://app.borapharma.cloud/login" class="btn btn-red btn-lg">Open App &nbsp;<i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#pricing" class="btn btn-outline-w btn-lg">See Plans</a>
+        </div>
+        <img src="assets/images/banner-BORApharma.jpg" alt="BORApharma Dashboard" class="img-display-sm">
+      </div>
+      <div>
+        <div class="why-box">
+          <div class="why-box-item">
+            <div class="wbi-ico"><i class="fa-solid fa-briefcase-medical"></i></div>
+            <div><div class="wbi-text">Dedicated Pharmacy Branding</div><div class="wbi-sub">Customised for medicine businesses, not generic shops.</div></div>
+          </div>
+          <div class="why-box-item">
+            <div class="wbi-ico"><i class="fa-solid fa-capsules"></i></div>
+            <div><div class="wbi-text">Drug-First Onboarding</div><div class="wbi-sub">Set up your medicine list in minutes with guided prompts.</div></div>
+          </div>
+          <div class="why-box-item">
+            <div class="wbi-ico"><i class="fa-solid fa-stethoscope"></i></div>
+            <div><div class="wbi-text">Pharmacy Vocabulary & Workflows</div><div class="wbi-sub">Batches, expiry, strips, dispensing — the language is right.</div></div>
+          </div>
+          <div class="why-box-item">
+            <div class="wbi-ico"><i class="fa-solid fa-cloud"></i></div>
+            <div><div class="wbi-text">BORAsuite Cloud Reliability</div><div class="wbi-sub">99.9% uptime backed by the BORAsuite platform engine.</div></div>
+          </div>
+          <div class="why-box-item">
+            <div class="wbi-ico"><i class="fa-solid fa-microchip"></i></div>
+            <div><div class="wbi-text">Ready for Future AI Support</div><div class="wbi-sub">Built for automation and analytics integrations ahead.</div></div>
+          </div>
+          <div class="why-box-item">
+            <div class="wbi-ico"><i class="fa-solid fa-users"></i></div>
+            <div><div class="wbi-text">Improves Compliance & Accountability</div><div class="wbi-sub">Role-based access, activity logs, and full audit trails.</div></div>
+          </div>
+        </div>
+        <img src="assets/images/borapharma-display1.jpg" alt="BORApharma Interface" class="img-display-sm">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHO IT'S FOR ══════════════════════════════════ -->
+<section id="whois" class="whois">
+  <div class="container">
+    <div class="sec-eye sec-eye-center">Who It's For</div>
+    <h2 class="sec-h2">Who Can Use<br><span class="acc">BORApharma?</span></h2>
+    <p class="sec-sub">Designed for pharmacies and medicine-related businesses that need speed, control, and accountability.</p>
+    <div class="who-grid">
+      <div class="who-card">
+        <i class="fa-solid fa-store-alt who-ico"></i>
+        <h3>Retail Pharmacies</h3>
+        <p>Full dispensing, stock control, and daily sales operations for standalone pharmacies.</p>
+      </div>
+      <div class="who-card">
+        <i class="fa-solid fa-first-aid who-ico"></i>
+        <h3>Drug Shops</h3>
+        <p>Simple and fast operations for licensed drug shops with tight stock oversight.</p>
+      </div>
+      <div class="who-card">
+        <i class="fa-solid fa-hospital who-ico"></i>
+        <h3>Clinic Pharmacies</h3>
+        <p>Integrated dispensing for clinic-attached pharmacies serving inpatient and outpatient needs.</p>
+      </div>
+      <div class="who-card">
+        <i class="fa-solid fa-truck-medical who-ico"></i>
+        <h3>Medical Stores</h3>
+        <p>Medical supply stores and drug distributors needing batch, inventory, and ordering control.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ══ PRICING ═══════════════════════════════════════ -->
+<section id="pricing" class="pricing">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-eye">Pricing</div>
+      <h2 class="sec-h2">Transparent Plans.<br><span class="acc">Zero Surprises.</span></h2>
+      <p class="sec-sub">Every plan includes all modules, full reports, and 24/7 support. No hidden fees — ever.</p>
+      <div class="pricing-toggle">
+        <span class="toggle-label active" id="monthlyLabel">Monthly</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="pricingToggle">
+          <span class="toggle-slider"></span>
+        </label>
+        <span class="toggle-label" id="yearlyLabel">Yearly <span class="save-badge">Save 2 months</span></span>
+      </div>
+    </div>
+    <div class="price-grid price-grid-4">
+      <div class="price-card">
+        <div class="pc-label">Free</div>
+        <div class="pc-amt" data-monthly="0" data-yearly="0"><span>UGX</span> 0</div>
+        <div class="pc-period" data-monthly="Per Month" data-yearly="Per Year">Per Month</div>
+        <div class="pc-div"></div>
+        <ul class="pc-list">
+          <li><i class="fa-solid fa-check y"></i> 1 Branch</li>
+          <li><i class="fa-solid fa-check y"></i> 1 User</li>
+          <li><i class="fa-solid fa-check y"></i> Basic POS (Sell products)</li>
+          <li><i class="fa-solid fa-check y"></i> Product search & categories</li>
+          <li><i class="fa-solid fa-check y"></i> Basic Stock (Add & Sell)</li>
+          <li><i class="fa-solid fa-check y"></i> Walk-in Customer</li>
+          <li><i class="fa-solid fa-check y"></i> Basic Receipt</li>
+          <li><i class="fa-solid fa-check y"></i> Basic Settings</li>
+          <li class="no"><i class="fa-solid fa-xmark n"></i> Barcode scanning</li>
+          <li class="no"><i class="fa-solid fa-xmark n"></i> Discounts</li>
+          <li class="no"><i class="fa-solid fa-xmark n"></i> Multi-payment</li>
+          <li class="no"><i class="fa-solid fa-xmark n"></i> Reports</li>
+        </ul>
+        <a href="https://app.borapharma.cloud/register" class="pc-cta pc-cta-out">Register</a>
+      </div>
+      <div class="price-card">
+        <div class="pc-label">Startup (20k)</div>
+        <div class="pc-amt" data-monthly="20000" data-yearly="200000"><span>UGX</span> 20,000</div>
+        <div class="pc-period" data-monthly="Per Month" data-yearly="Per Year">Per Month</div>
+        <div class="pc-div"></div>
+        <ul class="pc-list">
+          <li><i class="fa-solid fa-check y"></i> 1 Branch</li>
+          <li><i class="fa-solid fa-check y"></i> 1-2 Users</li>
+          <li><i class="fa-solid fa-check y"></i> Basic POS (Sell products)</li>
+          <li><i class="fa-solid fa-check y"></i> Product search & categories</li>
+          <li><i class="fa-solid fa-check y"></i> Basic Stock (Add & Sell)</li>
+          <li><i class="fa-solid fa-check y"></i> Opening Stock</li>
+          <li><i class="fa-solid fa-check y"></i> Add Customer</li>
+          <li><i class="fa-solid fa-check y"></i> Walk-in Customer</li>
+          <li><i class="fa-solid fa-check y"></i> Basic Receipt</li>
+          <li><i class="fa-solid fa-check y"></i> Basic Settings</li>
+          <li class="limited"><i class="fa-solid fa-minus n"></i> Limited Reports</li>
+          <li class="no"><i class="fa-solid fa-xmark n"></i> Barcode scanning</li>
+          <li class="no"><i class="fa-solid fa-xmark n"></i> Stock Transfers</li>
+        </ul>
+        <a href="https://app.borapharma.cloud/register" class="pc-cta pc-cta-out">Register</a>
+      </div>
+      <div class="price-card hot">
+        <div class="hot-badge"><i class="fa-solid fa-fire"></i> Most Popular</div>
+        <div class="pc-label">Business (60k)</div>
+        <div class="pc-amt" data-monthly="60000" data-yearly="600000"><span>UGX</span> 60,000</div>
+        <div class="pc-period" data-monthly="Per Month" data-yearly="Per Year">Per Month</div>
+        <div class="pc-div"></div>
+        <ul class="pc-list">
+          <li><i class="fa-solid fa-check y"></i> 1-2 Branches</li>
+          <li><i class="fa-solid fa-check y"></i> 3-5 Users</li>
+          <li><i class="fa-solid fa-check y"></i> Full Pharmacy Features</li>
+          <li><i class="fa-solid fa-check y"></i> Barcode scanning</li>
+          <li><i class="fa-solid fa-check y"></i> Discounts (cart/line)</li>
+          <li><i class="fa-solid fa-check y"></i> Multi-payment</li>
+          <li><i class="fa-solid fa-check y"></i> Pay later</li>
+          <li><i class="fa-solid fa-check y"></i> Full Inventory & Stock</li>
+          <li><i class="fa-solid fa-check y"></i> Stock Transfers</li>
+          <li><i class="fa-solid fa-check y"></i> Batch Tracking</li>
+          <li><i class="fa-solid fa-check y"></i> Expiry Tracking</li>
+          <li><i class="fa-solid fa-check y"></i> Credit Sales</li>
+          <li><i class="fa-solid fa-check y"></i> Full Reports</li>
+          <li class="limited"><i class="fa-solid fa-minus n"></i> Limited Role & Permissions</li>
+        </ul>
+        <a href="https://app.borapharma.cloud/register" class="pc-cta pc-cta-wh">Register</a>
+      </div>
+      <div class="price-card">
+        <div class="pc-label">Corporate (200k)</div>
+        <div class="pc-amt" data-monthly="200000" data-yearly="2000000"><span>UGX</span> 200,000</div>
+        <div class="pc-period" data-monthly="Per Month" data-yearly="Per Year">Per Month</div>
+        <div class="pc-div"></div>
+        <ul class="pc-list">
+          <li><i class="fa-solid fa-check y"></i> Unlimited Branches</li>
+          <li><i class="fa-solid fa-check y"></i> Unlimited Users</li>
+          <li><i class="fa-solid fa-check y"></i> All Features</li>
+          <li><i class="fa-solid fa-check y"></i> Full Wholesale/Distribution</li>
+          <li><i class="fa-solid fa-check y"></i> Batch & Expiry Control</li>
+          <li><i class="fa-solid fa-check y"></i> Expiry Blocking</li>
+          <li><i class="fa-solid fa-check y"></i> Advanced Batch Reports</li>
+          <li><i class="fa-solid fa-check y"></i> Goods Receipt / Delivery</li>
+          <li><i class="fa-solid fa-check y"></i> Credit Limits</li>
+          <li><i class="fa-solid fa-check y"></i> Customer Price Overrides</li>
+          <li><i class="fa-solid fa-check y"></i> Deposits / Wallet</li>
+          <li><i class="fa-solid fa-check y"></i> Advanced Analytics</li>
+          <li><i class="fa-solid fa-check y"></i> Audit Logs</li>
+          <li><i class="fa-solid fa-check y"></i> Priority Support</li>
+        </ul>
+        <a href="https://app.borapharma.cloud/register" class="pc-cta pc-cta-out">Register</a>
+      </div>
+    </div>
+    <p class="price-note">*All prices are exclusive of taxes. 14-day free trial included. No credit card required.</p>
+  </div>
+</section>
+
+<!-- ══ FAQ ════════════════════════════════════════════ -->
+<section id="faqs" class="faq">
+  <div class="container">
+    <!-- ... -->
+    <h2 class="sec-h2">Frequently Asked<br><span class="acc">Questions.</span></h2>
+    <p class="sec-sub">Quick answers before you start using BORApharma.</p>
+    <div class="faq-grid">
+      <div class="faq-card">
+        <h4><i class="fa-solid fa-circle-question"></i>Can I track medicine expiry dates automatically?</h4>
+        <p>Yes. BORApharma tracks expiry per batch and alerts you in advance so you can act before stock becomes a loss.</p>
+      </div>
+      <div class="faq-card">
+        <h4><i class="fa-solid fa-circle-question"></i>Can I sell by tablet, strip, or bottle?</h4>
+        <p>Yes. You can configure multiple selling units and the system deducts stock correctly at the right unit level every time.</p>
+      </div>
+      <div class="faq-card">
+        <h4><i class="fa-solid fa-circle-question"></i>Is BORApharma different from BORApos?</h4>
+        <p>Yes — BORApharma is a pharmacy-specific vertical experience powered by the BORAsuite engine, purpose-built for medicine workflows.</p>
+      </div>
+      <div class="faq-card">
+        <h4><i class="fa-solid fa-circle-question"></i>Does it work on phones and desktops?</h4>
+        <p>Yes. BORApharma is cloud-based and fully optimised for desktop, laptop, tablet, and mobile devices.</p>
+      </div>
+      <div class="faq-card">
+        <h4><i class="fa-solid fa-circle-question"></i>Can I start for free?</h4>
+        <p>Yes. Start on the Free package and upgrade when your pharmacy needs batch tracking and expiry alerts to protect stock.</p>
+      </div>
+      <div class="faq-card">
+        <h4><i class="fa-solid fa-circle-question"></i>Can I capture prescriptions?</h4>
+        <p>Prescription capture is supported as an optional pharmacy workflow — attach it to sales when required by your operations.</p>
+      </div>
+      <div class="faq-card">
+        <h4><i class="fa-solid fa-circle-question"></i>Can I manage multiple branches?</h4>
+        <p>Yes. Multi-branch management is available on the Pharmacy Business plan with independent data per branch.</p>
+      </div>
+      <div class="faq-card">
+        <h4><i class="fa-solid fa-circle-question"></i>Is internet required to use BORApharma?</h4>
+        <p>BORApharma works best online as a cloud-based system. An offline mode is on the product roadmap for future releases.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ════════════════════════════════════════════ -->
+<div class="cta-band">
+  <div class="cta-inner">
+    <h2>Start Managing Your<br>Pharmacy the Right Way.</h2>
+    <p>Join pharmacies using smarter tools for dispensing, stock control, expiry management, and daily operations.</p>
+    <div class="cta-btns">
+      <a href="https://app.borapharma.cloud/login" class="btn btn-white btn-xl"><i class="fa-solid fa-rocket"></i>Start Free Trial</a>
+      <a href="mailto:hello@borasuite.com" class="btn btn-outline-w btn-lg">Talk to Us</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FOOTER ═════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="foot-top">
+      <div>
+        <div class="foot-logo"><img src="assets/images/borapharma-logo.png" alt="BORApharma"></div>
+        <p class="foot-tagline">BORApharma is a dedicated pharmacy management system powered by the BORAsuite platform.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faqs">FAQs</a>
+        <a href="https://app.borapharma.cloud/login">Open App</a>
+      </div>
+      <div class="foot-col">
+        <h4>Access</h4>
+        <a href="https://app.borapharma.cloud/login">Login</a>
+        <a href="https://app.borapharma.cloud/login">Create Account</a>
+        <a href="https://borapharma.cloud">borapharma.cloud</a>
+        <a href="https://www.lwegatech.com" target="_blank">LWEGATECH LTD</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <div class="foot-ci"><i class="fa-solid fa-envelope"></i><a href="mailto:hello@borasuite.com">hello@borasuite.com</a></div>
+        <div class="foot-ci"><i class="fa-solid fa-phone"></i><a href="tel:+256393193190">+256 393 193 190</a></div>
+        <div class="foot-ci"><i class="fa-solid fa-globe"></i><a href="https://www.borapharma.cloud">www.borapharma.cloud</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p class="foot-copy">© 2026 <a href="https://borapharma.cloud">BORApharma</a>. Powered by <a href="https://borasuite.com">BORAsuite</a> and <a href="https://www.lwegatech.com">LWEGATECH</a>. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" class="soc"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="soc"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" class="soc"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="soc"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" class="soc"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="soc"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+
+const cur=document.getElementById('cur'),curR=document.getElementById('curR');
+document.addEventListener('mousemove',e=>{cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px';curR.style.left=e.clientX+'px';curR.style.top=e.clientY+'px';});
+document.querySelectorAll('a,button,.prob-card,.feat,.who-card,.price-card,.faq-card').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.style.width='18px';cur.style.height='18px';curR.style.width='55px';curR.style.height='55px';});
+  el.addEventListener('mouseleave',()=>{cur.style.width='10px';cur.style.height='10px';curR.style.width='38px';curR.style.height='38px';});
+});
+
+
+window.addEventListener('scroll',()=>document.getElementById('mainNav').classList.toggle('scrolled',scrollY>80));
+
+
+const navAs=document.querySelectorAll('.nav-links a[href^="#"]');
+document.querySelectorAll('section[id]').forEach(s=>new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){navAs.forEach(a=>a.classList.remove('active'));const a=document.querySelector(`.nav-links a[href="#${e.target.id}"]`);if(a)a.classList.add('active');}});},{threshold:.3}).observe(s));
+
+
+function toggleMob(){document.getElementById('mobMenu').classList.toggle('open');}
+document.querySelectorAll('.mob-menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mobMenu').classList.remove('open')));
+
+
+document.querySelectorAll('.prob-card,.feat,.who-card,.price-card,.faq-card,.why-box-item,.why-item,.sh-img').forEach((el,i)=>{
+  el.style.cssText+='opacity:0;transform:translateY(24px);transition:opacity .6s '+(i*.08)+'s cubic-bezier(.4,0,.2,1),transform .6s '+(i*.08)+'s cubic-bezier(.4,0,.2,1);';
+  new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)';}});},{threshold:.1}).observe(el);
+});
+
+
+const pricingToggle=document.getElementById('pricingToggle');
+const monthlyLabel=document.getElementById('monthlyLabel');
+const yearlyLabel=document.getElementById('yearlyLabel');
+const priceAmts=document.querySelectorAll('.pc-amt');
+const pricePeriods=document.querySelectorAll('.pc-period');
+
+function updatePricing(){
+  const isYearly=pricingToggle.checked;
+  monthlyLabel.classList.toggle('active',!isYearly);
+  yearlyLabel.classList.toggle('active',isYearly);
+  priceAmts.forEach(amt=>{
+    const value=isYearly?amt.dataset.yearly:amt.dataset.monthly;
+    const formattedValue = formatNumberWithCommas(value);
+    amt.innerHTML='<span>UGX</span> '+formattedValue;
+  });
+  pricePeriods.forEach(period=>{
+    const text=isYearly?period.dataset.yearly:period.dataset.monthly;
+    period.textContent=text;
+  });
+}
+
+
+function formatNumberWithCommas(num) {
+  if (num === '0') return '0';
+  return parseInt(num).toLocaleString();
+}
+
+pricingToggle.addEventListener('change',updatePricing);
+monthlyLabel.addEventListener('click',()=>{pricingToggle.checked=false;updatePricing();});
+yearlyLabel.addEventListener('click',()=>{pricingToggle.checked=true;updatePricing();});
+
+
+async function detectCountryAndConvertPrices() {
+  try {
+    
+    const response = await fetch('https://ipapi.co/json/');
+    const data = await response.json();
+    const country = data.country_code;
+    
+    
+    const isUganda = country === 'UG';
+    
+    const conversionRate = 3500;
+    
+    
+    const priceAmts = document.querySelectorAll('.pc-amt');
+    
+    priceAmts.forEach(amt => {
+      const monthlyValue = amt.dataset.monthly;
+      const yearlyValue = amt.dataset.yearly;
+      
+      if (isUganda) {
+        const currentPeriod = document.getElementById('pricingToggle').checked;
+        const value = currentPeriod ? yearlyValue : monthlyValue;
+        amt.innerHTML = `<span style="color: white; font-weight: bold;">UGX</span> ${formatNumberWithCommas(value)}`;
+      } else {
+        const currentPeriod = document.getElementById('pricingToggle').checked;
+        const ugxValue = currentPeriod ? yearlyValue : monthlyValue;
+        
+        
+        let usdValue;
+        if (ugxValue === '0') {
+          usdValue = '0';
+        } else {
+          
+          usdValue = (parseInt(ugxValue) / conversionRate).toFixed(0);
+        }
+        
+        amt.innerHTML = `<span>USD</span> $${usdValue}`;
+      }
+    });
+    
+  
+    window.userCountry = country;
+    window.isUganda = isUganda;
+    
+  } catch (error) {
+    console.log('Could not detect country, defaulting to UGX');
+    
+    const priceAmts = document.querySelectorAll('.pc-amt');
+    priceAmts.forEach(amt => {
+      amt.innerHTML = `<span style="color: white; font-weight: bold;">UGX</span> ${formatNumberWithCommas(amt.dataset.monthly)}`;
+    });
+  }
+}
+
+
+const originalUpdatePricing = updatePricing;
+updatePricing = function() {
+  originalUpdatePricing();
+  
+  
+  if (window.userCountry) {
+    const isUganda = window.isUganda;
+    const conversionRate = 3500;
+    const priceAmts = document.querySelectorAll('.pc-amt');
+    
+    priceAmts.forEach(amt => {
+      const currentPeriod = document.getElementById('pricingToggle').checked;
+      const ugxValue = currentPeriod ? amt.dataset.yearly : amt.dataset.monthly;
+      
+      if (isUganda) {
+        amt.innerHTML = `<span style="color: white; font-weight: bold;">UGX</span> ${formatNumberWithCommas(ugxValue)}`;
+      } else {
+        let usdValue;
+        if (ugxValue === '0') {
+          usdValue = '0';
+        } else {
+          
+          usdValue = (parseInt(ugxValue) / conversionRate).toFixed(0);
+        }
+        
+        amt.innerHTML = `<span>USD</span> $${usdValue}`;
+      }
+    });
+  }
+};
+
+detectCountryAndConvertPrices();
+</script>
+
+</body>
+</html>
